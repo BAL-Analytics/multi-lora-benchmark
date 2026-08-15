@@ -1,0 +1,49 @@
+{
+  "server": "lorax",
+  "gpu": "H100",
+  "model": "unsloth/Llama-3.2-3B-Instruct",
+  "rank": 16,
+  "arithmetic_ceiling": 0.013020833333333334,
+  "results": [
+    {
+      "wall_s": 5.357498335999992,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 44.79702744605768,
+      "latency_p50_s": 0.6744139689999997,
+      "config": "base",
+      "pool": 0
+    },
+    {
+      "wall_s": 6.828670187,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 35.14593521545339,
+      "latency_p50_s": 0.8565806720000069,
+      "config": "pool1",
+      "pool": 1
+    },
+    {
+      "wall_s": 6.923629753,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 34.66389864305039,
+      "latency_p50_s": 0.8781299860000047,
+      "config": "pool8",
+      "pool": 8
+    },
+    {
+      "wall_s": 7.8918855599999915,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 30.410983303716364,
+      "latency_p50_s": 0.9912565279999797,
+      "config": "pool32",
+      "pool": 32
+    }
+  ]
+}

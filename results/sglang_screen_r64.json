@@ -1,0 +1,149 @@
+{
+  "server": "sglang+bgmv",
+  "gpu": "H100",
+  "model": "unsloth/Llama-3.2-3B-Instruct",
+  "rank": 64,
+  "arithmetic_ceiling": 0.052083333333333336,
+  "results": [
+    {
+      "wall_s": 2.6737928230000136,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 89.76013322180975,
+      "latency_p50_s": 0.3349959589999969,
+      "config": "base",
+      "pool": 0,
+      "backend": "triton",
+      "env": {
+        "AIE_BGMV": "0"
+      }
+    },
+    {
+      "wall_s": 3.3507382149999785,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 71.62600734536987,
+      "latency_p50_s": 0.4261659150000128,
+      "config": "pool1_bgmv",
+      "pool": 1,
+      "backend": "triton",
+      "env": {
+        "AIE_BGMV": "1"
+      }
+    },
+    {
+      "wall_s": 3.381738903999974,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 70.96940562623692,
+      "latency_p50_s": 0.4229669600000534,
+      "config": "pool1_triton",
+      "pool": 1,
+      "backend": "triton",
+      "env": {
+        "AIE_BGMV": "0"
+      }
+    },
+    {
+      "wall_s": 3.6404268,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 65.92633589006651,
+      "latency_p50_s": 0.4525896819999957,
+      "config": "pool1_csgmv",
+      "pool": 1,
+      "backend": "csgmv",
+      "env": {
+        "AIE_BGMV": "0"
+      }
+    },
+    {
+      "wall_s": 3.6358117219999713,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 66.01001876631331,
+      "latency_p50_s": 0.4617007880000301,
+      "config": "pool32_bgmv",
+      "pool": 32,
+      "backend": "triton",
+      "env": {
+        "AIE_BGMV": "1"
+      }
+    },
+    {
+      "wall_s": 4.30714017899993,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 55.721427681911514,
+      "latency_p50_s": 0.5438757519999626,
+      "config": "pool32_triton",
+      "pool": 32,
+      "backend": "triton",
+      "env": {
+        "AIE_BGMV": "0"
+      }
+    },
+    {
+      "wall_s": 4.392822014999979,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 54.634583231572414,
+      "latency_p50_s": 0.5586437500001011,
+      "config": "pool32_csgmv",
+      "pool": 32,
+      "backend": "csgmv",
+      "env": {
+        "AIE_BGMV": "0"
+      }
+    },
+    {
+      "wall_s": 3.3562751749999507,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 71.507843512862,
+      "latency_p50_s": 0.4144873530000268,
+      "config": "pool8_bgmv",
+      "pool": 8,
+      "backend": "triton",
+      "env": {
+        "AIE_BGMV": "1"
+      }
+    },
+    {
+      "wall_s": 3.6407227470000407,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 65.92097687135343,
+      "latency_p50_s": 0.4577801499999623,
+      "config": "pool8_triton",
+      "pool": 8,
+      "backend": "triton",
+      "env": {
+        "AIE_BGMV": "0"
+      }
+    },
+    {
+      "wall_s": 3.7078341349999846,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 64.7278144765235,
+      "latency_p50_s": 0.46440008500007934,
+      "config": "pool8_csgmv",
+      "pool": 8,
+      "backend": "csgmv",
+      "env": {
+        "AIE_BGMV": "0"
+      }
+    }
+  ]
+}

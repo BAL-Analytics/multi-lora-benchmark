@@ -1,0 +1,80 @@
+{
+  "gpu": "H100",
+  "model": "unsloth/Llama-3.2-3B-Instruct",
+  "rank": 16,
+  "arithmetic_ceiling": 0.013020833333333334,
+  "results": [
+    {
+      "wall_s": 6.455371991999982,
+      "errors": 0,
+      "completed": 240,
+      "throughput_rps": 37.178337715847725,
+      "output_tok_per_s": 2379.4136138142544,
+      "latency_p50_s": 0.8331968839999888,
+      "latency_p99_s": 0.8784502459999999,
+      "config": "pool32_stock_flagoff",
+      "arm": "0",
+      "pool": 32
+    },
+    {
+      "wall_s": 6.433802764000006,
+      "errors": 0,
+      "completed": 240,
+      "throughput_rps": 37.30297753964528,
+      "output_tok_per_s": 2387.390562537298,
+      "latency_p50_s": 0.8288751800000114,
+      "latency_p99_s": 0.8720589609999934,
+      "config": "pool32_stock_flagon",
+      "arm": "0",
+      "pool": 32
+    },
+    {
+      "wall_s": 3.8844738740000366,
+      "errors": 0,
+      "completed": 240,
+      "throughput_rps": 61.78442893036117,
+      "output_tok_per_s": 3954.203451543115,
+      "latency_p50_s": 0.47938454799998453,
+      "latency_p99_s": 0.5725619329999745,
+      "config": "pool32_ours_flagon",
+      "arm": "1",
+      "pool": 32
+    },
+    {
+      "wall_s": 3.915917510999975,
+      "errors": 0,
+      "completed": 240,
+      "throughput_rps": 61.28831859349182,
+      "output_tok_per_s": 3922.4523899834767,
+      "latency_p50_s": 0.4870775159999994,
+      "latency_p99_s": 0.5202390059999971,
+      "config": "pool8_stock_flagoff",
+      "arm": "0",
+      "pool": 8
+    },
+    {
+      "wall_s": 3.8833278089999794,
+      "errors": 0,
+      "completed": 240,
+      "throughput_rps": 61.80266302622645,
+      "output_tok_per_s": 3955.3704336784926,
+      "latency_p50_s": 0.4806809680000015,
+      "latency_p99_s": 0.5156915700000582,
+      "config": "pool8_stock_flagon",
+      "arm": "0",
+      "pool": 8
+    },
+    {
+      "wall_s": 3.6932187329999806,
+      "errors": 0,
+      "completed": 240,
+      "throughput_rps": 64.98396584408349,
+      "output_tok_per_s": 4158.973814021343,
+      "latency_p50_s": 0.4582416790000252,
+      "latency_p99_s": 0.5686528489999318,
+      "config": "pool8_ours_flagon",
+      "arm": "1",
+      "pool": 8
+    }
+  ]
+}

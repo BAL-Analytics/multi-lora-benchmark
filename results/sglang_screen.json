@@ -1,0 +1,64 @@
+{
+  "server": "sglang",
+  "gpu": "H100",
+  "model": "unsloth/Llama-3.2-3B-Instruct",
+  "rank": 16,
+  "arithmetic_ceiling": 0.013020833333333334,
+  "results": [
+    {
+      "wall_s": 2.4126972449999897,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 99.4737323538499,
+      "latency_p50_s": 0.30364785800000504,
+      "config": "base",
+      "pool": 0,
+      "backend": null
+    },
+    {
+      "wall_s": 3.4175775829999964,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 70.22517972783656,
+      "latency_p50_s": 0.4296697540000025,
+      "config": "pool32_csgmv",
+      "pool": 32,
+      "backend": "csgmv"
+    },
+    {
+      "wall_s": 3.1505170080000084,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 76.1779731360204,
+      "latency_p50_s": 0.39658547499999486,
+      "config": "pool32_triton",
+      "pool": 32,
+      "backend": "triton"
+    },
+    {
+      "wall_s": 3.245939029999988,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 73.9385422159334,
+      "latency_p50_s": 0.4075930930000027,
+      "config": "pool8_csgmv",
+      "pool": 8,
+      "backend": "csgmv"
+    },
+    {
+      "wall_s": 2.85114813499996,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 84.17661539708226,
+      "latency_p50_s": 0.35665921099996467,
+      "config": "pool8_triton",
+      "pool": 8,
+      "backend": "triton"
+    }
+  ]
+}

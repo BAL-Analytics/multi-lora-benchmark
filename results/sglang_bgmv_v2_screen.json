@@ -1,0 +1,93 @@
+{
+  "server": "sglang+bgmv",
+  "gpu": "H100",
+  "model": "unsloth/Llama-3.2-3B-Instruct",
+  "rank": 16,
+  "arithmetic_ceiling": 0.013020833333333334,
+  "results": [
+    {
+      "wall_s": 2.621105417999985,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 91.56442100796168,
+      "latency_p50_s": 0.3298079039999777,
+      "config": "base",
+      "pool": 0,
+      "backend": "triton",
+      "aie_bgmv": "0"
+    },
+    {
+      "wall_s": 3.1959376829999826,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 75.09533157565053,
+      "latency_p50_s": 0.40271671799999353,
+      "config": "pool32_bgmv",
+      "pool": 32,
+      "backend": "triton",
+      "aie_bgmv": "1"
+    },
+    {
+      "wall_s": 3.356171289000031,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 71.51005694691699,
+      "latency_p50_s": 0.42424396400002706,
+      "config": "pool32_triton",
+      "pool": 32,
+      "backend": "triton",
+      "aie_bgmv": "0"
+    },
+    {
+      "wall_s": 3.595041297000023,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 66.75862115972753,
+      "latency_p50_s": 0.4510403330000372,
+      "config": "pool32_csgmv",
+      "pool": 32,
+      "backend": "csgmv",
+      "aie_bgmv": "0"
+    },
+    {
+      "wall_s": 3.078259159999959,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 77.9661449947584,
+      "latency_p50_s": 0.3858878460000028,
+      "config": "pool8_bgmv",
+      "pool": 8,
+      "backend": "triton",
+      "aie_bgmv": "1"
+    },
+    {
+      "wall_s": 3.1276773169998933,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 76.73425858080877,
+      "latency_p50_s": 0.38741239600005883,
+      "config": "pool8_triton",
+      "pool": 8,
+      "backend": "triton",
+      "aie_bgmv": "0"
+    },
+    {
+      "wall_s": 3.4306949330000407,
+      "errors": 0,
+      "completed": 240,
+      "first_error": "",
+      "throughput_rps": 69.956671953378,
+      "latency_p50_s": 0.4291560259999869,
+      "config": "pool8_csgmv",
+      "pool": 8,
+      "backend": "csgmv",
+      "aie_bgmv": "0"
+    }
+  ]
+}
